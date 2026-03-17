@@ -1,0 +1,201 @@
+{
+  "campus": "San José State University",
+  "center": {"lat": 37.3352, "lon": -121.8811},
+  "buildings": [
+    {
+      "name": "Engineering Building",
+      "id": "eng",
+      "lat": 37.3352,
+      "lon": -121.8818,
+      "floors": 9,
+      "elevators": [
+        {"id": "eng-elev-1", "floor_range": [1, 9], "status": "operational", "location": "East wing lobby near room 189"}
+      ],
+      "ramps": [
+        {"entrance": "south main", "grade_percent": 5.0, "surface": "concrete", "handrails": true}
+      ],
+      "accessible_entrances": ["south main (ramp)", "north ground level (flush)"],
+      "inaccessible_entrances": ["east side (3 steps, no ramp)"],
+      "accessible_restrooms": {"floors": [1, 3, 5, 7]},
+      "tactile_paths": true,
+      "automatic_doors": ["south main entrance"]
+    },
+    {
+      "name": "Student Union",
+      "id": "su",
+      "lat": 37.3365,
+      "lon": -121.8813,
+      "floors": 3,
+      "elevators": [
+        {"id": "su-elev-1", "floor_range": [1, 3], "status": "operational", "location": "Main atrium center"}
+      ],
+      "ramps": [
+        {"entrance": "west", "grade_percent": 6.5, "surface": "concrete", "handrails": true}
+      ],
+      "accessible_entrances": ["west ramp entrance", "east ground level"],
+      "inaccessible_entrances": [],
+      "accessible_restrooms": {"floors": [1, 2, 3]},
+      "tactile_paths": false,
+      "automatic_doors": ["west entrance", "east entrance"]
+    },
+    {
+      "name": "Dr. Martin Luther King Jr. Library",
+      "id": "mlk",
+      "lat": 37.3355,
+      "lon": -121.8853,
+      "floors": 8,
+      "elevators": [
+        {"id": "mlk-elev-1", "floor_range": [1, 8], "status": "operational", "location": "North side lobby"},
+        {"id": "mlk-elev-2", "floor_range": [1, 8], "status": "operational", "location": "South side lobby"}
+      ],
+      "ramps": [
+        {"entrance": "main east", "grade_percent": 4.0, "surface": "concrete", "handrails": true}
+      ],
+      "accessible_entrances": ["main east (ramp + automatic doors)", "south 4th street (flush)"],
+      "inaccessible_entrances": [],
+      "accessible_restrooms": {"floors": [1, 2, 3, 4, 5, 6, 7, 8]},
+      "tactile_paths": true,
+      "automatic_doors": ["main east", "south 4th street"]
+    },
+    {
+      "name": "Science Building",
+      "id": "sci",
+      "lat": 37.3346,
+      "lon": -121.8822,
+      "floors": 5,
+      "elevators": [
+        {"id": "sci-elev-1", "floor_range": [1, 5], "status": "operational", "location": "Central hallway"}
+      ],
+      "ramps": [
+        {"entrance": "north", "grade_percent": 7.0, "surface": "concrete", "handrails": true}
+      ],
+      "accessible_entrances": ["north ramp entrance"],
+      "inaccessible_entrances": ["south entrance (steps)"],
+      "accessible_restrooms": {"floors": [1, 3, 5]},
+      "tactile_paths": false,
+      "automatic_doors": ["north entrance"]
+    },
+    {
+      "name": "Clark Hall",
+      "id": "cl",
+      "lat": 37.3358,
+      "lon": -121.8830,
+      "floors": 4,
+      "elevators": [
+        {"id": "cl-elev-1", "floor_range": [1, 4], "status": "operational", "location": "Near east stairwell"}
+      ],
+      "ramps": [],
+      "accessible_entrances": ["south ground level (flush entry)"],
+      "inaccessible_entrances": ["north entrance (2 steps)"],
+      "accessible_restrooms": {"floors": [1, 3]},
+      "tactile_paths": false,
+      "automatic_doors": []
+    },
+    {
+      "name": "Event Center",
+      "id": "ec",
+      "lat": 37.3357,
+      "lon": -121.8788,
+      "floors": 2,
+      "elevators": [
+        {"id": "ec-elev-1", "floor_range": [1, 2], "status": "operational", "location": "Main lobby"}
+      ],
+      "ramps": [
+        {"entrance": "main west", "grade_percent": 5.5, "surface": "concrete", "handrails": true}
+      ],
+      "accessible_entrances": ["main west (ramp)", "south ground level"],
+      "inaccessible_entrances": [],
+      "accessible_restrooms": {"floors": [1, 2]},
+      "tactile_paths": true,
+      "automatic_doors": ["main west"]
+    },
+    {
+      "name": "Administration Building",
+      "id": "admin",
+      "lat": 37.3350,
+      "lon": -121.8833,
+      "floors": 4,
+      "elevators": [
+        {"id": "admin-elev-1", "floor_range": [1, 4], "status": "operational", "location": "Main lobby"}
+      ],
+      "ramps": [
+        {"entrance": "south", "grade_percent": 5.0, "surface": "concrete", "handrails": true}
+      ],
+      "accessible_entrances": ["south ramp", "east ground level"],
+      "inaccessible_entrances": [],
+      "accessible_restrooms": {"floors": [1, 2, 3]},
+      "tactile_paths": false,
+      "automatic_doors": ["south entrance"]
+    },
+    {
+      "name": "MacQuarrie Hall",
+      "id": "macq",
+      "lat": 37.3342,
+      "lon": -121.8825,
+      "floors": 5,
+      "elevators": [
+        {"id": "macq-elev-1", "floor_range": [1, 5], "status": "operational", "location": "North corridor"}
+      ],
+      "ramps": [
+        {"entrance": "west", "grade_percent": 6.0, "surface": "concrete", "handrails": true}
+      ],
+      "accessible_entrances": ["west ramp", "south ground level"],
+      "inaccessible_entrances": ["east (steps)"],
+      "accessible_restrooms": {"floors": [1, 3, 5]},
+      "tactile_paths": false,
+      "automatic_doors": ["west entrance"]
+    },
+    {
+      "name": "Tower Hall",
+      "id": "tower",
+      "lat": 37.3360,
+      "lon": -121.8820,
+      "floors": 3,
+      "elevators": [
+        {"id": "tower-elev-1", "floor_range": [1, 3], "status": "operational", "location": "Lobby"}
+      ],
+      "ramps": [
+        {"entrance": "main", "grade_percent": 5.5, "surface": "concrete", "handrails": true}
+      ],
+      "accessible_entrances": ["main ramp"],
+      "inaccessible_entrances": [],
+      "accessible_restrooms": {"floors": [1, 2]},
+      "tactile_paths": false,
+      "automatic_doors": ["main entrance"]
+    },
+    {
+      "name": "Student Wellness Center",
+      "id": "swc",
+      "lat": 37.3348,
+      "lon": -121.8805,
+      "floors": 2,
+      "elevators": [
+        {"id": "swc-elev-1", "floor_range": [1, 2], "status": "operational", "location": "Central"}
+      ],
+      "ramps": [
+        {"entrance": "north", "grade_percent": 4.5, "surface": "concrete", "handrails": true}
+      ],
+      "accessible_entrances": ["north ramp", "east ground level"],
+      "inaccessible_entrances": [],
+      "accessible_restrooms": {"floors": [1, 2]},
+      "tactile_paths": true,
+      "automatic_doors": ["north", "east"]
+    }
+  ],
+  "pathways": [
+    {"from": "eng", "to": "su", "distance_ft": 800, "surface": "concrete", "wheelchair_accessible": true, "has_curb_cuts": true, "notes": "Flat path through Paseo de San Carlos"},
+    {"from": "eng", "to": "sci", "distance_ft": 350, "surface": "concrete", "wheelchair_accessible": true, "has_curb_cuts": true, "notes": "Direct path south"},
+    {"from": "su", "to": "mlk", "distance_ft": 1200, "surface": "concrete", "wheelchair_accessible": true, "has_curb_cuts": true, "notes": "Along San Fernando St, use crosswalk at 4th St"},
+    {"from": "su", "to": "ec", "distance_ft": 900, "surface": "concrete", "wheelchair_accessible": true, "has_curb_cuts": true, "notes": "East along San Carlos"},
+    {"from": "sci", "to": "cl", "distance_ft": 500, "surface": "concrete", "wheelchair_accessible": true, "has_curb_cuts": true, "notes": "Through inner campus"},
+    {"from": "mlk", "to": "cl", "distance_ft": 700, "surface": "concrete", "wheelchair_accessible": true, "has_curb_cuts": true, "notes": "South on 4th St then east"}
+  ],
+  "known_construction_zones": [],
+  "campus_disability_services": {
+    "name": "Accessible Education Center",
+    "building": "Administration Building Room 110",
+    "phone": "408-924-6000",
+    "lat": 37.3350,
+    "lon": -121.8833
+  }
+}

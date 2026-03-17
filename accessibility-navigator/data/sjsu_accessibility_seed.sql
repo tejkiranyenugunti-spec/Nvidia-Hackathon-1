@@ -1,0 +1,2 @@
+-- Seed data is loaded via campus_accessibility.json and barrier_reports table.
+-- Run backend to auto-create SQLite schema (models/database.py init_db).

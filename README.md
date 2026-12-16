@@ -67,8 +67,7 @@ Access-Path-AI/
 ├── accessibility-navigator/
 │   ├── backend/           # FastAPI app, LangGraph pipeline, agent logic
 │   └── frontend/          # Next.js app, Mapbox integration, UI components
-├── .gitignore
-└── PUSH_TO_GITHUB.md
+└── .gitignore
 ```
 
 ---
